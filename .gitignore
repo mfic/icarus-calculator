@@ -4,5 +4,6 @@ __pycache__/
 .venv/
 venv/
 data/*.tmp
+data/loadouts.json
 review.md
 docker-compose.traefik.yml
